@@ -1,0 +1,7 @@
+# ninja log v6
+2	564	7790604377473527	CMakeFiles/L1_2024_1.dir/main.cpp.obj	3c96048e03ffc407
+3	441	7790607065012834	CMakeFiles/L1_2024_1.dir/Biblioteca/FuncionesAuxiliares.cpp.obj	f08ca02cc997393f
+442	574	7790607069393454	L1_2024_1.exe	75423c500afee6fa
+62	1356	7790661467351753	CMakeFiles/L1_2024_1.dir/main.cpp.obj	9daa4bab83c2c47d
+69	1365	7790661467408184	CMakeFiles/L1_2024_1.dir/Biblioteca/FuncionesAuxiliares.cpp.obj	334a6bff54c41453
+1365	1705	7790661480378896	L1_2024_1.exe	b8f2546aef92213f

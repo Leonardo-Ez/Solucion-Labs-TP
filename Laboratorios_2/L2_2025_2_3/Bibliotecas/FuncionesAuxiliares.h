@@ -1,0 +1,8 @@
+//
+// Created by CompuCraft Lenovo i5 on 15/09/2025.
+//
+
+#ifndef L2_2025_2_3_FUNCIONESAUXILIARES_H
+#define L2_2025_2_3_FUNCIONESAUXILIARES_H
+
+#endif //L2_2025_2_3_FUNCIONESAUXILIARES_H

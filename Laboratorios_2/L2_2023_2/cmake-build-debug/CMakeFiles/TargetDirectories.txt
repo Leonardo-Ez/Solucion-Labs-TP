@@ -1,0 +1,3 @@
+D:/Programacion/CLion practica/Laboratorios_2/L2_2023_2/cmake-build-debug/CMakeFiles/L2_2023_2.dir
+D:/Programacion/CLion practica/Laboratorios_2/L2_2023_2/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/Programacion/CLion practica/Laboratorios_2/L2_2023_2/cmake-build-debug/CMakeFiles/rebuild_cache.dir
